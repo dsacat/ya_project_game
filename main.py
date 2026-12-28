@@ -1,9 +1,10 @@
 """Точка запуска игры «On the verge of death....»."""
 
+
 import arcade
 
-from module.window import GameWindow
+from monetka.window import Window
 
 if __name__ == "__main__":
-    GameWindow()
+    Window()
     arcade.run()
